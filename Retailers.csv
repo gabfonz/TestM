@@ -1,0 +1,73 @@
+Retailer,Contact,Retailer ID,Order Date,Payment Date,Region--State,Beverage Brand,Price per Unit,Units Sold
+Costco,Ana -Costco,1128299,2022-01-20,2022-02-19,West--California,Coca-Cola,0.39999999999999997,7750
+Costco,Ana -Costco,1128299,2022-01-20,2022-03-26,West--California,Diet Coke,0.5,7750
+Costco,Ana -Costco,1128299,2022-01-20,2022-03-26,West--California,Sprite,0.5,7750
+Costco,Ana -Costco,1128299,2022-01-20,2022-02-26,West--California,Fanta,0.5,6250
+Costco,Ana -Costco,1128299,2022-01-20,2022-02-19,West--California,Powerade,0.55,5750
+Costco,Ana -Costco,1128299,2022-01-20,2022-02-19,West--California,Dasani Water,0.5,7750
+Costco,Ana -Costco,1128299,2022-02-20,2022-03-22,West--California,Coca-Cola,0.39999999999999997,8250
+Costco,Ana -Costco,1128299,2022-02-20,2022-03-22,West--California,Diet Coke,0.5,7250
+Costco,Ana -Costco,1128299,2022-02-20,2022-03-22,West--California,Sprite,0.5,7250
+Costco,Ana -Costco,1128299,2022-02-20,2022-03-22,West--California,Fanta,0.5,5750
+Costco,Ana -Costco,1128299,2022-02-20,2022-03-25,West--California,Powerade,0.55,5000
+Costco,Ana -Costco,1128299,2022-02-20,2022-03-22,West--California,Dasani Water,0.5,7000
+Costco,Ana -Costco,1128299,2022-03-19,2022-04-18,West--California,Coca-Cola,0.5,8500
+Costco,Ana -Costco,1128299,2022-03-19,2022-04-18,West--California,Diet Coke,0.6,7000
+Costco,Ana -Costco,1128299,2022-03-19,2022-04-18,West--California,Sprite,0.6,7000
+Costco,Ana -Costco,1128299,2022-03-19,2022-04-18,West--California,Fanta,0.6,6000
+Costco,Ana -Costco,1128299,2022-03-19,2022-04-18,West--California,Powerade,0.65,5000
+Costco,Ana -Costco,1128299,2022-03-19,2022-04-18,West--California,Dasani Water,0.6,7000
+Costco,Ana -Costco,1128299,2022-04-20,2022-05-20,West--California,Coca-Cola,0.6,8750
+Costco,Ana -Costco,1128299,2022-04-20,2022-05-20,West--California,Diet Coke,0.65,6750
+Costco,Ana -Costco,1128299,2022-04-20,2022-05-20,West--California,Sprite,0.65,7250
+Costco,Ana -Costco,1128299,2022-04-20,2022-05-20,West--California,Fanta,0.6,6250
+Costco,Ana -Costco,1128299,2022-04-20,2022-05-20,West--California,Powerade,0.65,5250
+Costco,Ana -Costco,1128299,2022-04-20,2022-05-20,West--California,Dasani Water,0.8,7000
+Costco,Ana -Costco,1128299,2022-05-21,2022-06-20,West--California,Coca-Cola,0.6,9000
+Costco,Ana -Costco,1128299,2022-05-21,2022-06-20,West--California,Diet Coke,0.65,7500
+Costco,Ana -Costco,1128299,2022-05-21,2022-06-20,West--California,Sprite,0.65,7500
+Costco,Ana -Costco,1128299,2022-05-21,2022-06-20,West--California,Fanta,0.6,6500
+Costco,Ana -Costco,1128299,2022-05-21,2022-06-20,West--California,Powerade,0.65,5500
+Costco,Ana -Costco,1128299,2022-05-21,2022-06-20,West--California,Dasani Water,0.8,7250
+Costco,Ana -Costco,1128299,2022-06-20,2022-07-20,West--California,Coca-Cola,0.6,9750
+Costco,Ana -Costco,1128299,2022-06-20,2022-07-20,West--California,Diet Coke,0.65,8250
+Costco,Ana -Costco,1128299,2022-06-20,2022-07-20,West--California,Sprite,0.65,8250
+Costco,Ana -Costco,1128299,2022-06-20,2022-07-20,West--California,Fanta,0.6,7000
+Costco,Ana -Costco,1128299,2022-06-20,2022-07-20,West--California,Powerade,0.65,5750
+Costco,Ana -Costco,1128299,2022-06-20,2022-07-20,West--California,Dasani Water,0.8,8750
+Costco,Ana -Costco,1128299,2022-07-19,2022-08-18,West--California,Coca-Cola,0.6,10250
+Costco,Ana -Costco,1128299,2022-07-19,2022-08-18,West--California,Diet Coke,0.65,8750
+Costco,Ana -Costco,1128299,2022-07-19,2022-08-18,West--California,Sprite,0.65,8250
+Costco,Ana -Costco,1128299,2022-07-19,2022-08-18,West--California,Fanta,0.6,7250
+Costco,Ana -Costco,1128299,2022-07-19,2022-08-18,West--California,Powerade,0.65,7750
+Costco,Ana -Costco,1128299,2022-07-19,2022-08-18,West--California,Dasani Water,0.8,7750
+Costco,Ana -Costco,1128299,2022-08-20,2022-09-19,West--California,Coca-Cola,0.65,9750
+Costco,Ana -Costco,1128299,2022-08-20,2022-09-19,West--California,Diet Coke,0.7000000000000001,9250
+Costco,Ana -Costco,1128299,2022-08-20,2022-09-19,West--California,Sprite,0.65,8000
+Costco,Ana -Costco,1128299,2022-08-20,2022-09-19,West--California,Fanta,0.65,7500
+Costco,Ana -Costco,1128299,2022-08-20,2022-09-19,West--California,Powerade,0.75,7500
+Costco,Ana -Costco,1128299,2022-08-20,2022-09-19,West--California,Dasani Water,0.8,7250
+Costco,Ana -Costco,1128299,2022-09-21,2022-10-21,West--California,Coca-Cola,0.55,9250
+Costco,Ana -Costco,1128299,2022-09-21,2022-10-21,West--California,Diet Coke,0.6000000000000001,9250
+Costco,Ana -Costco,1128299,2022-09-21,2022-10-21,West--California,Sprite,0.55,7750
+Costco,Ana -Costco,1128299,2022-09-21,2022-10-21,West--California,Fanta,0.55,7250
+Costco,Ana -Costco,1128299,2022-09-21,2022-10-21,West--California,Powerade,0.65,7250
+Costco,Ana -Costco,1128299,2022-09-21,2022-10-21,West--California,Dasani Water,0.7000000000000001,7750
+Costco,Ana -Costco,1128299,2022-10-20,2022-11-19,West--California,Coca-Cola,0.55,8750
+Costco,Ana -Costco,1128299,2022-10-20,2022-11-19,West--California,Diet Coke,0.6000000000000001,8750
+Costco,Ana -Costco,1128299,2022-10-20,2022-11-19,West--California,Sprite,0.55,7000
+Costco,Ana -Costco,1128299,2022-10-20,2022-11-19,West--California,Fanta,0.55,6750
+Costco,Ana -Costco,1128299,2022-10-20,2022-11-19,West--California,Powerade,0.65,6500
+Costco,Ana -Costco,1128299,2022-10-20,2022-11-19,West--California,Dasani Water,0.7000000000000001,7000
+Costco,Ana -Costco,1128299,2022-11-20,2022-12-20,West--California,Coca-Cola,0.55,8750
+Costco,Ana -Costco,1128299,2022-11-20,2022-12-20,West--California,Diet Coke,0.6000000000000001,8750
+Costco,Ana -Costco,1128299,2022-11-20,2022-12-20,West--California,Sprite,0.55,7250
+Costco,Ana -Costco,1128299,2022-11-20,2022-12-20,West--California,Fanta,0.55,7000
+Costco,Ana -Costco,1128299,2022-11-20,2022-12-20,West--California,Powerade,0.65,6500
+Costco,Ana -Costco,1128299,2022-11-20,2022-12-20,West--California,Dasani Water,0.7000000000000001,7750
+Costco,Ana -Costco,1128299,2022-12-19,2023-01-18,West--California,Coca-Cola,0.55,9750
+Costco,Ana -Costco,1128299,2022-12-19,2023-01-18,West--California,Diet Coke,0.6000000000000001,9750
+Costco,Ana -Costco,1128299,2022-12-19,2023-01-18,West--California,Sprite,0.55,7750
+Costco,Ana -Costco,1128299,2022-12-19,2023-01-18,West--California,Fanta,0.55,7750
+Costco,Ana -Costco,1128299,2022-12-19,2023-01-18,West--California,Powerade,0.65,7000
+Costco,Ana -Costco,1128299,2022-12-19,2023-01-18,West--California,Dasani Water,0.7000000000000001,8000
