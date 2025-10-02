@@ -1,7 +1,7 @@
 let
     // Charger le CSV depuis SharePoint via le lien de partage direct
     Source = Csv.Document(
-        Web.Contents("https://centralesupelec-my.sharepoint.com/:x:/r/personal/gabriel_fonseca_student-cs_fr/Documents/Retailers.csv?d=wd5c05578b15c454fa6084f0502a492ee&csf=1&web=1&e=AIOxf9"),
+        Web.Contents("https://raw.githubusercontent.com/gabfonz/TestM/refs/heads/main/Retailers.csv"),
         [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.None]
     ),
 
